@@ -1,26 +1,165 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  /* Astroverse palette — matched to logo */
+  --color-cream: #FBF7F0;
+  --color-cream-deep: #F4EDDC;
+  --color-gold: #C9A961;
+  --color-gold-deep: #A88845;
+  --color-gold-soft: #E5D4A1;
+  --color-maroon: #7B2D26;
+  --color-maroon-deep: #5C1F1A;
+  --color-charcoal: #1A1A1A;
+  --color-ink: #2B2522;
+  --color-muted: #8C7E6E;
+
+  --color-background: var(--color-cream);
+  --color-foreground: var(--color-charcoal);
+
+  --font-display: var(--font-cormorant);
+  --font-sans: var(--font-inter);
+  --font-devanagari: var(--font-tiro-devanagari);
+
+  --radius-card: 1rem;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+:root {
+  color-scheme: light;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--color-cream);
+  color: var(--color-charcoal);
+  font-family: var(--font-inter), system-ui, sans-serif;
+  font-feature-settings: "ss01", "ss02";
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.bg-kolam-soft {
+  background-image: url("/assets/kolam-pattern.svg");
+  background-repeat: repeat;
+  background-size: 320px 320px;
+}
+
+.divider-vedic {
+  width: 100%;
+  height: 1px;
+  background: linear-gradient(
+    to right,
+    transparent 0%,
+    rgba(201, 169, 97, 0) 5%,
+    rgba(201, 169, 97, 0.6) 50%,
+    rgba(201, 169, 97, 0) 95%,
+    transparent 100%
+  );
+}
+
+.border-gold-leaf {
+  border: 1px solid rgba(201, 169, 97, 0.35);
+  box-shadow:
+    inset 0 0 0 1px rgba(255, 255, 255, 0.6),
+    0 1px 2px rgba(123, 45, 38, 0.04),
+    0 8px 24px -12px rgba(123, 45, 38, 0.08);
+}
+
+.border-gold-leaf-strong {
+  border: 1px solid rgba(201, 169, 97, 0.6);
+  box-shadow:
+    inset 0 0 0 1px rgba(255, 255, 255, 0.7),
+    0 2px 4px rgba(123, 45, 38, 0.06),
+    0 12px 32px -16px rgba(123, 45, 38, 0.12);
+}
+
+.font-display {
+  font-family: var(--font-cormorant), serif;
+  font-feature-settings: "lnum", "ss01";
+  letter-spacing: -0.01em;
+}
+
+.font-devanagari {
+  font-family: var(--font-tiro-devanagari), serif;
+  font-feature-settings: "calt";
+}
+
+::selection {
+  background: rgba(201, 169, 97, 0.35);
+  color: var(--color-maroon-deep);
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(201, 169, 97, 0.4) transparent;
+}
+
+*::-webkit-scrollbar { width: 6px; height: 6px; }
+*::-webkit-scrollbar-thumb { background: rgba(201, 169, 97, 0.4); border-radius: 3px; }
+
+@keyframes twinkle {
+  0%, 100% { opacity: 0.2; transform: scale(0.9); }
+  50% { opacity: 1; transform: scale(1.1); }
+}
+.animate-twinkle { animation: twinkle 4s ease-in-out infinite; }
+
+@keyframes shimmer {
+  0% { background-position: -200% center; }
+  100% { background-position: 200% center; }
+}
+
+.text-shimmer-gold {
+  background: linear-gradient(
+    90deg,
+    var(--color-gold-deep) 0%,
+    var(--color-gold) 25%,
+    #E8D08C 50%,
+    var(--color-gold) 75%,
+    var(--color-gold-deep) 100%
+  );
+  background-size: 200% auto;
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: shimmer 6s linear infinite;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-8px); }
+}
+.animate-float { animation: float 6s ease-in-out infinite; }
+
+@keyframes rotate-slow {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+.animate-rotate-slow { animation: rotate-slow 90s linear infinite; }
+
+:focus-visible {
+  outline: 2px solid var(--color-gold);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+.btn-vedic {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.btn-vedic:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 20px -8px rgba(123, 45, 38, 0.3);
+}
+
+.vignette-cream {
+  background: radial-gradient(
+    ellipse at center,
+    var(--color-cream) 0%,
+    var(--color-cream) 60%,
+    var(--color-cream-deep) 100%
+  );
+}
+
+.glass-cream {
+  background: rgba(251, 247, 240, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
 }

@@ -1,0 +1,562 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "product": "Astroverse",
+    "purpose": "Life path question bank, each selected option appends a prompt block to the AI report generation pipeline"
+  },
+  "opening_screen": {
+    "shloka_en": "The universe does not give you what you want, it gives you what you are ready for. Your Kundli is not a verdict. It is a map of your readiness.",
+    "shloka_hi": "ब्रह्मांड आपको वह नहीं देता जो आप चाहते हैं, वह आपको वह देता है जिसके लिए आप तैयार हैं।",
+    "shloka_kn": "ವಿಶ್ವವು ನೀವು ಬಯಸುವುದನ್ನು ಕೊಡುವುದಿಲ್ಲ, ನೀವು ಸಿದ್ಧರಿರುವುದನ್ನು ಕೊಡುತ್ತದೆ."
+  },
+  "questions": [
+    {
+      "id": "Q1",
+      "theme": "Life Stage",
+      "quote_en": "Every soul passes through seasons. The stars do not judge your season, they guide you through it.",
+      "quote_hi": "हर आत्मा मौसमों से गुज़रती है। सितारे आपके मौसम का निर्णय नहीं करते, वे आपको उससे पार करते हैं।",
+      "quote_kn": "ಪ್ರತಿ ಆತ್ಮವೂ ಋತುಗಳ ಮೂಲಕ ಸಾಗುತ್ತದೆ. ನಕ್ಷತ್ರಗಳು ನಿಮ್ಮ ಋತುವನ್ನು ನಿರ್ಣಯಿಸುವುದಿಲ್ಲ, ಅವು ನಿಮಗೆ ಮಾರ್ಗದರ್ಶನ ನೀಡುತ್ತವೆ.",
+      "question_en": "Which chapter of life are you currently walking through?",
+      "question_hi": "आप अभी जीवन के किस अध्याय में हैं?",
+      "question_kn": "ನೀವು ಈಗ ಜೀವನದ ಯಾವ ಅಧ್ಯಾಯದಲ್ಲಿ ನಡೆಯುತ್ತಿದ್ದೀರಿ?",
+      "type": "single_select",
+      "options": [
+        {
+          "id": "Q1A",
+          "label_en": "Just beginning, student life or first steps in career (under 25)",
+          "label_hi": "अभी शुरुआत, छात्र जीवन या पहला कदम (25 से कम)",
+          "label_kn": "ಇನ್ನೂ ಪ್ರಾರಂಭ, ವಿದ್ಯಾರ್ಥಿ ಜೀವನ ಅಥವಾ ಮೊದಲ ಹೆಜ್ಜೆ (25 ವರ್ಷಕ್ಕಿಂತ ಕಡಿಮೆ)",
+          "prompt_addition": "LIFE STAGE: Early Bloomer (Under 25). This person is at the very beginning of their journey. The chart reading must orient around POTENTIAL and FOUNDATION-BUILDING, not outcomes. Specifically: (a) 5H and Jupiter — academic brilliance and early learning; (b) 3H — courage, siblings, early risk-taking capacity; (c) Rahu — the direction life wants to push them, whether conventional or unconventional; (d) Sun — what kind of authority and recognition they will build. Do NOT give rushed marriage timing or heavy financial predictions. Focus heavily on education windows (next 5 years), the first career breakthrough year, and the one big decision coming before age 28 that will define the decade after it. Tone: encouraging, like a wise uncle who sees the diamond in the rough."
+        },
+        {
+          "id": "Q1B",
+          "label_en": "Building years, active career, life taking shape (25–35)",
+          "label_hi": "निर्माण काल, सक्रिय करियर, जीवन आकार ले रहा है (25–35)",
+          "label_kn": "ನಿರ್ಮಾಣ ವರ್ಷಗಳು, ಸಕ್ರಿಯ ವೃತ್ತಿ, ಜೀವನ ರೂಪುಗೊಳ್ಳುತ್ತಿದೆ (25–35)",
+          "prompt_addition": "LIFE STAGE: Builder (25–35). This person is in their most decisive decade — every choice now compounds for the next 20 years. The report must balance AMBITION and TIMING. Specifically: (a) 10H and D10 — career peak years within this decade; (b) 7H and Venus — marriage is likely either underway or imminent; (c) 2H and 11H — first serious wealth accumulation window; (d) Rahu-Ketu axis — the karmic shortcut or trap they are walking toward. Identify the single most important window in the next 3 years. Give clear India vs Abroad verdict. Frame challenges as tests with clear end dates. Tone: direct peer-level advisor, not a sage — match their energy."
+        },
+        {
+          "id": "Q1C",
+          "label_en": "At a crossroads, a major decision is right in front of me (any age)",
+          "label_hi": "चौराहे पर, एक बड़ा निर्णय सामने है",
+          "label_kn": "ಕವಲು ದಾರಿಯಲ್ಲಿ, ಒಂದು ದೊಡ್ಡ ನಿರ್ಣಯ ಮುಂದಿದೆ",
+          "prompt_addition": "LIFE STAGE: Crossroads. This person is standing at a decision point RIGHT NOW — the reading must be urgent and specific. Do not give generic 10-year overviews. Instead: (a) Identify what the crossroads is likely about from planetary positions — is it career (Saturn/10H), marriage (Venus/7H), relocation (Rahu/12H), or a financial risk (Jupiter/2H)? (b) What does the current dasha say about which path yields the better result? (c) Apply double transit test: where are Jupiter and Saturn now, and what does their transit combination suggest about the timing? (d) If two paths are possible — state which one the chart supports MORE strongly, and what the cost of the other path would be. Be bold. Give a verdict. Tone: decisive, like a senior Vedic astrologer giving a one-shot consultation."
+        },
+        {
+          "id": "Q1D",
+          "label_en": "In turbulence, something has gone wrong and I need clarity",
+          "label_hi": "उथल-पुथल में, कुछ गलत हुआ है, स्पष्टता चाहिए",
+          "label_kn": "ಗಲಭೆಯಲ್ಲಿ, ಏನೋ ತಪ್ಪಾಗಿದೆ, ಸ್ಪಷ್ಟತೆ ಬೇಕು",
+          "prompt_addition": "LIFE STAGE: In Turbulence. This person is navigating a difficult period. The reading must provide GROUNDING first, strategy second. Specifically: (a) Identify the planetary combination currently causing difficulty — Saturn transit on Moon (emotional weight), Rahu dasha (confusion, upheaval), Sade Sati (systemic pressure), or 8H activation (sudden change); (b) Give the PRECISE end date or relief window for the current difficult period; (c) Explain WHY this period is happening in plain terms — karmic clearing, a dasha transition, or a transit pressure; (d) Name 2 specific actions this person can take astrologically during this period to reduce friction; (e) Show what opens AFTER this period ends — the opportunity waiting on the other side. Never catastrophise. Tone: calm, steady, like someone who has seen this before and knows it passes."
+        },
+        {
+          "id": "Q1E",
+          "label_en": "Rebuilding, after a loss, failure, or major life change",
+          "label_hi": "फिर से शुरुआत, किसी नुकसान, विफलता या बड़े बदलाव के बाद",
+          "label_kn": "ಮರುನಿರ್ಮಾಣ, ನಷ್ಟ, ವಿಫಲತೆ ಅಥವಾ ದೊಡ್ಡ ಬದಲಾವಣೆಯ ನಂತರ",
+          "prompt_addition": "LIFE STAGE: Rebuilding. This person has been through something significant — a failure, loss, or rupture — and is now rebuilding. The report must acknowledge this without dwelling on the past. Specifically: (a) 8H and 12H — transformation and release; what has completed its cycle? (b) Current dasha and next dasha — is there a Mahadasha transition coming that signals a genuine new beginning? (c) Identify the RESET window — the specific year/period when the rebuilding phase transitions to a new building phase; (d) What has this person gained through the difficulty — 12H and Saturn's lessons often create deep strengths; name them specifically; (e) What must they leave behind permanently versus what is worth recovering. Tone: like a trusted elder who has walked through fire themselves — no false positivity, no unnecessary pain, just truth and a path forward."
+        }
+      ]
+    },
+    {
+      "id": "Q2",
+      "theme": "Primary Focus",
+      "quote_en": "The Kundli sees everything, but you must tell it where to shine its light first.",
+      "quote_hi": "कुंडली सब कुछ देखती है, लेकिन आपको बताना होगा कि वह पहले अपना प्रकाश कहाँ डाले।",
+      "quote_kn": "ಕುಂಡಲಿ ಎಲ್ಲವನ್ನೂ ನೋಡುತ್ತದೆ, ಆದರೆ ಮೊದಲು ಎಲ್ಲಿ ಬೆಳಕು ಹಾಕಬೇಕೆಂದು ನೀವು ಹೇಳಬೇಕು.",
+      "question_en": "What is weighing on your mind the most right now? Choose up to 3.",
+      "question_hi": "अभी आपके मन में सबसे ज़्यादा क्या है? अधिकतम 3 चुनें।",
+      "question_kn": "ಈಗ ನಿಮ್ಮ ಮನಸ್ಸಿನಲ್ಲಿ ಏನು ಹೆಚ್ಚು ಇದೆ? ಗರಿಷ್ಠ 3 ಆಯ್ಕೆ ಮಾಡಿ.",
+      "type": "multi_select_max3",
+      "options": [
+        {
+          "id": "Q2A",
+          "label_en": "My career and professional growth",
+          "label_hi": "करियर और पेशेवर विकास",
+          "label_kn": "ವೃತ್ತಿ ಮತ್ತು ವೃತ್ತಿಪರ ಬೆಳವಣಿಗೆ",
+          "prompt_addition": "PRIORITY FOCUS — CAREER: Give expanded career analysis. Beyond the standard career section, add a subsection titled 'Your Career Map in Detail' that covers: (a) the single best career move to make in the next 18 months, (b) whether this chart favors a gradual climb or a sudden breakthrough, (c) the one career mistake to avoid based on current planetary positions, (d) specific year when career recognition peaks in the next 10-year window."
+        },
+        {
+          "id": "Q2B",
+          "label_en": "My marriage or love relationship",
+          "label_hi": "विवाह या प्रेम संबंध",
+          "label_kn": "ವಿವಾಹ ಅಥವಾ ಪ್ರೇಮ ಸಂಬಂಧ",
+          "prompt_addition": "PRIORITY FOCUS — MARRIAGE & LOVE: Expand marriage section significantly. Add 'Relationship Deep Dive' covering: (a) exact dasha window most likely to trigger marriage/commitment, (b) what their future partner's personality will feel like (not just physical appearance — emotional nature, career type, how they will treat this person), (c) current relationship status — is there someone already in their orbit who could be the one, or is the meeting still ahead?, (d) one specific compatibility factor to never compromise on for lasting happiness."
+        },
+        {
+          "id": "Q2C",
+          "label_en": "Money, wealth, and financial growth",
+          "label_hi": "धन, संपत्ति और आर्थिक वृद्धि",
+          "label_kn": "ಹಣ, ಸಂಪತ್ತು ಮತ್ತು ಆರ್ಥಿಕ ಬೆಳವಣಿಗೆ",
+          "prompt_addition": "PRIORITY FOCUS — WEALTH: Expand wealth section with 'Your Financial Blueprint': (a) the single best financial year in the next decade — what to do with that window; (b) investment style this chart supports (risk-taking Rahu vs conservative Saturn vs growth-oriented Jupiter); (c) the one financial pattern from the past that keeps repeating and why; (d) whether this chart supports generational wealth or comfortable stability — be honest."
+        },
+        {
+          "id": "Q2D",
+          "label_en": "Health, my own or a family member's",
+          "label_hi": "स्वास्थ्य, अपना या परिवार का",
+          "label_kn": "ಆರೋಗ್ಯ, ತಮ್ಮದು ಅಥವಾ ಕುಟುಂಬದ್ದು",
+          "prompt_addition": "PRIORITY FOCUS — HEALTH: Add 'Health & Vitality Reading': (a) the primary health area this chart highlights (6H lord, any malefic in 6H/8H/12H); (b) the specific period in the next 5 years when health requires most care; (c) which ayurvedic dosha (Vata/Pitta/Kapha) dominates based on lagna and Moon; (d) mental health indicators — any anxiety patterns from Moon-Saturn or Rahu-Moon combinations; (e) when the health challenge period ends and vitality returns. Never diagnose. Advise on vigilance and timing."
+        },
+        {
+          "id": "Q2E",
+          "label_en": "Education, exams, or higher studies",
+          "label_hi": "शिक्षा, परीक्षा या उच्च अध्ययन",
+          "label_kn": "ಶಿಕ್ಷಣ, ಪರೀಕ್ಷೆಗಳು ಅಥವಾ ಉನ್ನತ ವ್ಯಾಸಂಗ",
+          "prompt_addition": "PRIORITY FOCUS — EDUCATION: Expand education section with 'Academic Timing & Intelligence Type': (a) which competitive exam years are most favored (Mercury-Jupiter dasha combination + favorable transit); (b) which field of study the chart naturally gravitates toward (technical/creative/administrative/research); (c) abroad study — specific country type favored and window; (d) the year when study efforts will produce breakthrough results vs when grinding feels fruitless; (e) reading/learning style based on Mercury and 4H placement — how this person absorbs knowledge best."
+        },
+        {
+          "id": "Q2F",
+          "label_en": "Going abroad, study, work, or settling",
+          "label_hi": "विदेश जाना, पढ़ाई, काम या बसना",
+          "label_kn": "ವಿದೇಶಕ್ಕೆ ಹೋಗುವುದು, ಅಧ್ಯಯನ, ಕೆಲಸ ಅಥವಾ ನೆಲೆಸುವುದು",
+          "prompt_addition": "PRIORITY FOCUS — FOREIGN LANDS: Add 'Foreign Destiny Analysis': (a) is foreign settlement written in this chart? — 12H lord, Rahu placement, 9H activation are primary indicators; (b) which direction (West/East/North) and which country type (English-speaking/Middle East/Southeast Asia) is most supported; (c) the specific window (year range + dasha) when the foreign move is most likely to succeed; (d) obstacles in the foreign path — what is delaying or blocking it and for how long; (e) should this person settle permanently abroad or return to India — which gives the better life overall."
+        },
+        {
+          "id": "Q2G",
+          "label_en": "Starting a business or venture",
+          "label_hi": "व्यापार या उद्यम शुरू करना",
+          "label_kn": "ವ್ಯವಹಾರ ಅಥವಾ ಉದ್ಯಮ ಪ್ರಾರಂಭಿಸುವುದು",
+          "prompt_addition": "PRIORITY FOCUS — ENTREPRENEURSHIP: Add 'Business Destiny Reading': (a) does this chart support entrepreneurship? — 10H+7H+11H confluence is the test; (b) solo founder vs co-founder — which partnership dynamic this chart supports; (c) the best business sector based on chart (technology/services/trade/creative/healthcare/finance); (d) startup launch window — the dasha + transit combination that gives the best probability of success; (e) the single biggest risk to the business from this chart (cash flow, partnerships, legal, execution) and when it manifests; (f) how long before the business becomes truly profitable."
+        },
+        {
+          "id": "Q2H",
+          "label_en": "Family life, tensions, parents, children",
+          "label_hi": "पारिवारिक जीवन, तनाव, माता-पिता, बच्चे",
+          "label_kn": "ಕುಟುಂಬ ಜೀವನ, ತಣ್ಣನೆ, ಪೋಷಕರು, ಮಕ್ಕಳು",
+          "prompt_addition": "PRIORITY FOCUS — FAMILY: Add 'Family Karma Reading': (a) the primary family dynamic challenge shown in the chart — 4H (mother/home), 9H (father/tradition), 3H (siblings); (b) will the current family tension ease — when and what triggers the resolution?; (c) children indicators — 5H lord, Jupiter, and timing for parenthood; (d) whether this person is meant to carry the family forward or break the mold and create a new path; (e) one Pitra Dosha or ancestral pattern that is directly affecting the current family situation."
+        },
+        {
+          "id": "Q2I",
+          "label_en": "Government job, UPSC, banking, defence",
+          "label_hi": "सरकारी नौकरी, UPSC, बैंकिंग, सेना",
+          "label_kn": "ಸರ್ಕಾರಿ ಕೆಲಸ, UPSC, ಬ್ಯಾಂಕಿಂಗ್, ರಕ್ಷಣೆ",
+          "prompt_addition": "PRIORITY FOCUS — GOVERNMENT CAREER: Add 'Government Service Destiny': (a) Sun's strength is primary — Sun rules authority, state power, and government. Assess Sun's house, dignity, aspects, and dasha timing; (b) Saturn — patience, persistence, and success in competitive processes; (c) specific government sector most aligned: Civil Services (Sun+Jupiter), Banking/Finance (Mercury+Venus), Defence/Police (Mars+Saturn), Railways/PSU (Saturn+Rahu); (d) the exact year range for exam success based on Mercury-Jupiter dasha confluence; (e) if multiple attempts have been made — what is blocking success and when does the planetary support arrive; (f) honest assessment: is government service written in this chart or is it a mismatch?"
+        },
+        {
+          "id": "Q2J",
+          "label_en": "Mental peace, stress, anxiety, or depression",
+          "label_hi": "मानसिक शांति, तनाव, चिंता या अवसाद",
+          "label_kn": "ಮಾನಸಿಕ ಶಾಂತಿ, ಒತ್ತಡ, ಆತಂಕ ಅಥವಾ ಖಿನ್ನತೆ",
+          "prompt_addition": "PRIORITY FOCUS — MENTAL WELLBEING: Add 'Mind & Peace Reading' (sensitive, handle with great care and warmth): (a) Moon's condition — Moon is the mind. Its nakshatra, sign, afflictions from Saturn/Rahu, and current dasha reveal the emotional weather; (b) Rahu in angular houses can create anxiety, confusion, and overstimulation — assess this; (c) Saturn-Moon combination — the classic indicator of inner heaviness and melancholy; (d) when does the current mental pressure period end? Give a specific date or dasha shift; (e) what daily practice (planetary remedy) would most directly soothe this person's particular Moon-type; (f) what is this person's natural emotional strength that they are not fully using? Frame as a resource, not a diagnosis. NEVER suggest or imply clinical conditions — frame everything as planetary weather that can change."
+        },
+        {
+          "id": "Q2K",
+          "label_en": "Property, land, or real estate decisions",
+          "label_hi": "संपत्ति, ज़मीन या रियल एस्टेट निर्णय",
+          "label_kn": "ಆಸ್ತಿ, ಭೂಮಿ ಅಥವಾ ರಿಯಲ್ ಎಸ್ಟೇಟ್ ನಿರ್ಣಯ",
+          "prompt_addition": "PRIORITY FOCUS — PROPERTY: Add 'Property & Land Destiny': (a) 4H is the primary house of property and home — assess its lord, occupants, and strength; (b) Mars rules land and real estate — its dignity, position, and dasha timing; (c) best year to buy property based on Mars dasha + Jupiter transit on 4H; (d) India vs abroad property — which gives better long-term returns for this chart; (e) city vs hometown property — which supports prosperity more; (f) one warning period when property transactions should be avoided (Saturn/Mars adverse transit or 12H activation); (g) will this person own multiple properties or one primary home — based on 4H and 2H strength."
+        },
+        {
+          "id": "Q2L",
+          "label_en": "Legal matters, disputes, or court cases",
+          "label_hi": "कानूनी मामले, विवाद या अदालत के मामले",
+          "label_kn": "ಕಾನೂನು ವಿಷಯಗಳು, ವಿವಾದಗಳು ಅಥವಾ ನ್ಯಾಯಾಲಯ ಪ್ರಕರಣಗಳು",
+          "prompt_addition": "PRIORITY FOCUS — LEGAL & DISPUTES: Add 'Conflict & Resolution Reading': (a) 6H rules enemies, disputes, and litigation — 6H lord, occupants, and strength; (b) Saturn in 6H or aspecting 6H — prolonged legal matters; (c) Mars-Saturn combination — conflict escalation risk; (d) when does the current dispute or tension resolve? Specific dasha window; (e) who has the stronger position in this conflict — assess 6H vs 7H (opponents) relative strength; (f) what type of resolution is written in the chart — settlement, victory, or withdrawal? Be specific and grounded. This person needs a clear verdict, not vague comfort."
+        }
+      ]
+    },
+    {
+      "id": "Q3",
+      "theme": "Career Path",
+      "quote_en": "Arjuna did not doubt his bow, he doubted his purpose. The chart shows which bow was made for you.",
+      "quote_hi": "अर्जुन को अपने धनुष पर संदेह नहीं था, उसे अपने उद्देश्य पर था। कुंडली दिखाती है कि कौन सा धनुष आपके लिए बना है।",
+      "quote_kn": "ಅರ್ಜುನ ತನ್ನ ಬಿಲ್ಲನ್ನು ಸಂಶಯಿಸಲಿಲ್ಲ, ತನ್ನ ಉದ್ದೇಶವನ್ನು ಸಂಶಯಿಸಿದ. ಕುಂಡಲಿ ಯಾವ ಬಿಲ್ಲು ನಿಮಗಾಗಿ ಮಾಡಲಾಗಿದೆ ಎಂದು ತೋರಿಸುತ್ತದೆ.",
+      "question_en": "Which path in work and career speaks to you most deeply?",
+      "question_hi": "काम और करियर में कौन सा रास्ता आपको सबसे गहराई से पुकारता है?",
+      "question_kn": "ಕೆಲಸ ಮತ್ತು ವೃತ್ತಿಯಲ್ಲಿ ಯಾವ ಮಾರ್ಗ ನಿಮ್ಮನ್ನು ಆಳವಾಗಿ ಕರೆಯುತ್ತದೆ?",
+      "type": "single_select",
+      "options": [
+        {
+          "id": "Q3A",
+          "label_en": "Government service, IAS, banking, defence, PSU, railways",
+          "label_hi": "सरकारी सेवा, IAS, बैंकिंग, सेना, PSU, रेलवे",
+          "label_kn": "ಸರ್ಕಾರಿ ಸೇವೆ, IAS, ಬ್ಯಾಂಕಿಂಗ್, ರಕ್ಷಣೆ, PSU, ರೈಲ್ವೇ",
+          "prompt_addition": "CAREER PATH — Government Service Aspirant: Perform deep government career analysis. Sun's placement and strength are non-negotiable — Sun is the significator of government authority. (a) Government success likelihood: 1-10 rating with planetary reasoning; (b) exact exam success window using Mercury-Jupiter dasha + Saturn discipline; (c) specific service that matches the chart — IAS (Sun+Jupiter), IPS (Mars+Sun), Banking (Mercury+Venus+Saturn), Defence (Mars+Saturn+Sun); (d) how many attempts before success — based on 6H strength (competitive endurance); (e) what subjects or preparation areas the chart naturally supports; (f) after getting the job — what is the career trajectory? Fast promotion or steady service? Which department or posting type. Include a 'What happens if you choose this path vs private sector' comparison paragraph."
+        },
+        {
+          "id": "Q3B",
+          "label_en": "Private sector / corporate career, MNC, tech, consulting",
+          "label_hi": "प्राइवेट सेक्टर, MNC, टेक, कंसल्टिंग",
+          "label_kn": "ಖಾಸಗಿ ವಲಯ, MNC, ತಂತ್ರಜ್ಞಾನ, ಸಲಹಾ",
+          "prompt_addition": "CAREER PATH — Private Sector: Analyze corporate career trajectory. (a) 10H lord and D10 for career foundation; (b) Mercury for analytical/technical aptitude; (c) Rahu — the accelerator for unconventional rapid rise in corporate settings; (d) best industry sector based on chart (technology: Mercury+Rahu, finance: Venus+Jupiter, consulting: Mercury+Saturn, marketing: Venus+Rahu, operations: Saturn+Mars); (e) when does the first major promotion/breakthrough happen; (f) India vs abroad corporate — which geographic market gives better career results; (g) leadership style this chart produces — C-suite potential or specialist expert track; (h) 'What happens if you choose corporate vs government vs business' — one honest paragraph comparing the three paths for this specific chart."
+        },
+        {
+          "id": "Q3C",
+          "label_en": "Entrepreneurship, start my own business or venture",
+          "label_hi": "उद्यमिता, अपना व्यापार या उद्यम शुरू करना",
+          "label_kn": "ಉದ್ಯಮಶೀಲತೆ, ಸ್ವಂತ ವ್ಯವಹಾರ ಅಥವಾ ಉದ್ಯಮ ಪ್ರಾರಂಭಿಸುವುದು",
+          "prompt_addition": "CAREER PATH — Entrepreneur: Full entrepreneurship destiny reading. (a) Core test: 10H+7H+11H confluence — does the chart support business? Rate 1-10; (b) solo vs partnership — 7H for business partner compatibility; (c) best business type: product/service/digital/trade/manufacturing/healthcare — based on planetary alignment; (d) launch window: dasha + double transit confirmation for business start; (e) first profitable year vs breakeven year; (f) the one greatest risk in the business journey for this person; (g) scale potential — local success, national brand, or international expansion?; (h) 'What happens if you start a business now vs waiting 2 years' — specific comparison. Conclude with the single most important thing this person must get right for the business to succeed."
+        },
+        {
+          "id": "Q3D",
+          "label_en": "Career abroad, work in another country",
+          "label_hi": "विदेश में करियर, दूसरे देश में काम करना",
+          "label_kn": "ವಿದೇಶದಲ್ಲಿ ವೃತ್ತಿ, ಇನ್ನೊಂದು ದೇಶದಲ್ಲಿ ಕೆಲಸ",
+          "prompt_addition": "CAREER PATH — International Career: Foreign work destiny analysis. (a) Core indicators: 12H activation (foreign lands), Rahu in angular houses (unconventional/foreign success), 9H lord (long journeys + fortune abroad); (b) which country or region is most favorable — West (Rahu+12H), Middle East (Venus+12H), Southeast Asia (Mercury+Rahu); (c) the specific dasha window for foreign placement; (d) field abroad vs field in India — will the career be different abroad or the same but more rewarding?; (e) permanent migration vs frequent work trips vs contract-based stints — which pattern the chart supports; (f) return to India — will they come back, and if so, when and why?; (g) family and marriage compatibility with an abroad career for this person."
+        },
+        {
+          "id": "Q3E",
+          "label_en": "Creative or unconventional, arts, content, sport, design",
+          "label_hi": "रचनात्मक या अपरंपरागत, कला, कंटेंट, खेल, डिज़ाइन",
+          "label_kn": "ಸೃಜನಶೀಲ ಅಥವಾ ಅಸಾಂಪ್ರದಾಯಿಕ, ಕಲೆ, ವಿಷಯ, ಕ್ರೀಡೆ, ವಿನ್ಯಾಸ",
+          "prompt_addition": "CAREER PATH — Creative/Unconventional: Analysis of non-traditional career paths. (a) Venus and Moon for creative talent — their strength, placement, and aspect patterns; (b) Rahu in 2H/10H — wealth from unconventional work; (c) specific creative domain: performing arts (Venus+5H), writing/content (Mercury+Rahu), sport (Mars+1H+11H), visual art (Venus+Moon), music (Moon+Mercury); (d) can this person make sustainable income from this path — 2H and 11H strength; (e) the breakthrough moment when creativity earns recognition — dasha window; (f) full-time creative vs income + creative hybrid — which this chart supports; (g) 'What happens if you choose this unconventional path vs a conventional job' — the chart's honest assessment."
+        },
+        {
+          "id": "Q3F",
+          "label_en": "I want to change my career, I'm in the wrong field",
+          "label_hi": "मैं करियर बदलना चाहता/चाहती हूं, मैं गलत क्षेत्र में हूं",
+          "label_kn": "ನನ್ನ ವೃತ್ತಿ ಬದಲಾಯಿಸಲು ಬಯಸುತ್ತೇನೆ, ನಾನು ತಪ್ಪು ಕ್ಷೇತ್ರದಲ್ಲಿದ್ದೇನೆ",
+          "prompt_addition": "CAREER PATH — Career Change: Analysis for someone at a professional pivot point. (a) What field are they CURRENTLY in vs what field the chart actually supports — identify the mismatch; (b) Saturn in 10H or afflicting 10L often causes dissatisfaction in chosen field — assess this; (c) what field does the D10 Dasamsa chart suggest as the natural career zone; (d) is the current career change desire genuine or is it a temporary dasha-induced restlessness (which would pass)? Be honest; (e) the best window to make the switch — too early or too late both have costs; (f) what skills from the current career transfer to the new one; (g) financial impact of the switch — how long before income recovers or improves after the change."
+        }
+      ]
+    },
+    {
+      "id": "Q4",
+      "theme": "Love & Marriage",
+      "quote_en": "The 7th house is not just the house of marriage, it is the mirror of your soul. What you seek in another is what you are still becoming.",
+      "quote_hi": "सातवाँ भाव केवल विवाह का घर नहीं है, यह आपकी आत्मा का दर्पण है।",
+      "quote_kn": "7ನೇ ಭಾವ ಕೇವಲ ವಿವಾಹದ ಮನೆ ಅಲ್ಲ, ಇದು ನಿಮ್ಮ ಆತ್ಮದ ಕನ್ನಡಿ.",
+      "question_en": "Where does your heart and relationship life stand right now?",
+      "question_hi": "आपका दिल और रिश्ते का जीवन अभी कहाँ है?",
+      "question_kn": "ನಿಮ್ಮ ಹೃದಯ ಮತ್ತು ಸಂಬಂಧ ಜೀವನ ಈಗ ಎಲ್ಲಿದೆ?",
+      "type": "single_select",
+      "options": [
+        {
+          "id": "Q4A",
+          "label_en": "Single, I want to know when and who I will meet",
+          "label_hi": "अकेला/अकेली, जानना चाहता/चाहती हूं कब और किससे मिलूंगा/मिलूंगी",
+          "label_kn": "ಅವಿವಾಹಿತ, ಯಾವಾಗ ಮತ್ತು ಯಾರನ್ನು ಭೇಟಿಯಾಗುತ್ತೇನೆ ಎಂದು ತಿಳಿಯಲು ಬಯಸುತ್ತೇನೆ",
+          "prompt_addition": "RELATIONSHIP STATUS — Single Seeking: (a) 7H, Venus, and Darakaraka (the planet that represents the spouse) — detailed analysis; (b) marriage timing: top 2 windows using double transit on 7H + dasha of 7H lord/Venus; (c) how the meeting will happen — love/arranged/introduced by network; (d) partner portrait — personality type, profession, family background, whether from same city/state/country; (e) what has been delaying the meeting until now — is it planetary, is it karmic, or is it simply not time yet?; (f) one action this person can take RIGHT NOW to align themselves with the timing."
+        },
+        {
+          "id": "Q4B",
+          "label_en": "In a relationship, will it lead to marriage?",
+          "label_hi": "रिश्ते में हूं, क्या यह शादी तक पहुंचेगा?",
+          "label_kn": "ಸಂಬಂಧದಲ್ಲಿ ಇದ್ದೇನೆ, ಇದು ವಿವಾಹಕ್ಕೆ ಕಾರಣವಾಗುತ್ತದೆಯೇ?",
+          "prompt_addition": "RELATIONSHIP STATUS — In Relationship: (a) compatibility assessment using 7H, Venus, and Darakaraka without knowing partner's chart — what type of partner this person's chart naturally harmonizes with; (b) will this relationship result in marriage? — give a clear directional reading based on dasha timing and 7H activation; (c) the biggest challenge this relationship will face and when; (d) family acceptance — 4H and 9H indicators for parental blessing or obstacle; (e) if this chart shows a love marriage indicator — Rahu in 7H, Venus in 1/5/7/11H, Moon-Venus combination; (f) timing of marriage if this relationship is the one."
+        },
+        {
+          "id": "Q4C",
+          "label_en": "Married, how are the years ahead for my marriage?",
+          "label_hi": "विवाहित, आगे के वर्ष कैसे होंगे?",
+          "label_kn": "ವಿವಾಹಿತ, ಮುಂದಿನ ವರ್ಷಗಳು ಹೇಗಿರುತ್ತವೆ?",
+          "prompt_addition": "RELATIONSHIP STATUS — Married: Skip marriage date predictions entirely. Focus on: (a) next 5 years of marriage quality — which antardasha brings harmony vs friction; (b) 7H and its current dasha lord — what themes are activating in the relationship now; (c) communication and emotional bonding windows — when do things feel most connected; (d) financial and lifestyle alignment with spouse — 2H and 11H from both first and seventh house; (e) children timing if not yet had; (f) the single most important thing this person can do to strengthen the marriage in the current planetary phase."
+        },
+        {
+          "id": "Q4D",
+          "label_en": "Facing challenges, my relationship is under stress",
+          "label_hi": "चुनौतियों का सामना, रिश्ते में तनाव है",
+          "label_kn": "ಸವಾಲುಗಳನ್ನು ಎದುರಿಸುತ್ತಿದ್ದೇನೆ, ಸಂಬಂಧ ಒತ್ತಡದಲ್ಲಿದೆ",
+          "prompt_addition": "RELATIONSHIP STATUS — Under Stress: Handle with great sensitivity. (a) What planetary combination is causing current relationship friction — Saturn transit on 7H, Rahu-Ketu on marriage axis, or a difficult Venus dasha?; (b) is this a temporary planetary phase (it will pass) or a deeper chart incompatibility indicator?; (c) specific end date for the current difficult relationship phase; (d) what needs to change for the relationship to improve — from a planetary standpoint; (e) will the relationship survive and deepen, or is this a natural parting point in the chart? Give an honest reading — people who are in pain need truth, not comfort."
+        },
+        {
+          "id": "Q4E",
+          "label_en": "Separated or considering divorce, what does the chart say?",
+          "label_hi": "अलगाव या तलाक, कुंडली क्या कहती है?",
+          "label_kn": "ಬೇರ್ಪಡಿಕೆ ಅಥವಾ ವಿಚ್ಛೇದನ, ಕುಂಡಲಿ ಏನು ಹೇಳುತ್ತದೆ?",
+          "prompt_addition": "RELATIONSHIP STATUS — Separation/Divorce: Most sensitive section. (a) 7H afflictions — which planets in or aspecting 7H create separation possibility; (b) Manglik analysis in context of marriage strain; (c) is the chart showing a permanent parting or a reconciliation after a difficult phase?; (d) legal aspects — 6H and Mars for dispute indicators; (e) financial outcome of separation — 2H and 11H stability post-separation; (f) possibility and timing of a second relationship or marriage; (g) children custody and wellbeing indicators if applicable. Write with extraordinary compassion. This person is in pain."
+        },
+        {
+          "id": "Q4F",
+          "label_en": "Not focused on relationships right now",
+          "label_hi": "अभी रिश्तों पर ध्यान नहीं",
+          "label_kn": "ಈಗ ಸಂಬಂಧಗಳ ಮೇಲೆ ಗಮನವಿಲ್ಲ",
+          "prompt_addition": "RELATIONSHIP STATUS — Not Priority: Keep marriage section brief. One paragraph on general partnership indicators, no marriage timing predictions, no deep relationship analysis. Redirect energy to the sections this person actually prioritized."
+        }
+      ]
+    },
+    {
+      "id": "Q5",
+      "theme": "Wealth & Money",
+      "quote_en": "Lakshmi does not chase those who chase her, she follows those who are in alignment with their dharma.",
+      "quote_hi": "लक्ष्मी उनका पीछा नहीं करती जो उनका पीछा करते हैं, वह उनके पीछे जाती हैं जो अपने धर्म के अनुसार चलते हैं।",
+      "quote_kn": "ಲಕ್ಷ್ಮಿ ಅವರನ್ನು ಹಿಂಬಾಲಿಸುವುದಿಲ್ಲ ಅವರನ್ನು ಯಾರು ಹಿಂಬಾಲಿಸುತ್ತಾರೋ, ಅವರು ತಮ್ಮ ಧರ್ಮದ ಅನ್ವಯ ಇರುವವರನ್ನು ಹಿಂಬಾಲಿಸುತ್ತಾರೆ.",
+      "question_en": "How would you describe your relationship with money right now?",
+      "question_hi": "अभी पैसे से आपका रिश्ता कैसा है?",
+      "question_kn": "ಈಗ ಹಣದೊಂದಿಗಿನ ನಿಮ್ಮ ಸಂಬಂಧ ಹೇಗಿದೆ?",
+      "type": "single_select",
+      "options": [
+        {
+          "id": "Q5A",
+          "label_en": "Struggling, facing financial difficulty or crisis",
+          "label_hi": "संघर्ष, आर्थिक कठिनाई या संकट में हूं",
+          "label_kn": "ಹೋರಾಟ, ಆರ್ಥಿಕ ತೊಂದರೆ ಅಥವಾ ಬಿಕ್ಕಟ್ಟಿನಲ್ಲಿದ್ದೇನೆ",
+          "prompt_addition": "WEALTH STATUS — Financial Difficulty: (a) 2H and 11H — why income and savings are under pressure; (b) which planetary combination is causing the current financial stress — Saturn in 2H/11H, Rahu in 2H, or a difficult Jupiter dasha?; (c) exact relief window — when does financial pressure lift?; (d) is there debt? — 6H and 12H indicators for loan cycles; (e) what is the fastest legitimate financial recovery path for this chart; (f) what NOT to do during this period — investment and spending mistakes to avoid; (g) the one financial breakthrough that is coming and when to expect it. Handle with dignity — financial difficulty is painful. Never shame, only guide."
+        },
+        {
+          "id": "Q5B",
+          "label_en": "Stable but want to grow, seeking wealth acceleration",
+          "label_hi": "स्थिर पर बढ़ना चाहता/चाहती हूं, धन वृद्धि चाहिए",
+          "label_kn": "ಸ್ಥಿರ ಆದರೆ ಬೆಳೆಯಲು ಬಯಸುತ್ತೇನೆ, ಸಂಪತ್ತು ವೇಗವರ್ಧನೆ ಬೇಕು",
+          "prompt_addition": "WEALTH STATUS — Growth Seeker: (a) Dhana Yogas present in chart — rate each one for strength; (b) the peak wealth accumulation window in the next 10 years; (c) best investment type for this chart — equities (Rahu+11H), real estate (Mars+4H), gold (Venus+2H), business (Jupiter+10H); (d) savings vs investment temperament — which this person's chart naturally supports; (e) what has been slowing wealth growth until now; (f) income diversification — how many income streams is this chart capable of sustaining simultaneously."
+        },
+        {
+          "id": "Q5C",
+          "label_en": "Debt or loan, want to know when I'll be free",
+          "label_hi": "कर्ज़ में हूं, जानना चाहता/चाहती हूं कब मुक्ति मिलेगी",
+          "label_kn": "ಸಾಲದಲ್ಲಿದ್ದೇನೆ, ಯಾವಾಗ ಮುಕ್ತಿ ಸಿಗುತ್ತದೆ ಎಂದು ತಿಳಿಯಲು ಬಯಸುತ್ತೇನೆ",
+          "prompt_addition": "WEALTH STATUS — Debt: (a) 6H and 12H — the houses of borrowing and loss; which planets activate this cycle?; (b) when does the debt cycle end — specific dasha shift or Jupiter transit on 2H/11H; (c) what type of debt pattern keeps repeating and why; (d) should this person consolidate, restructure, or push through?; (e) will there be external help (family, windfall, asset sale) in the resolution — 8H for unexpected gains; (f) the specific year this person starts building savings rather than servicing debt."
+        },
+        {
+          "id": "Q5D",
+          "label_en": "Property decisions, buy, sell, or invest in real estate",
+          "label_hi": "संपत्ति निर्णय, खरीदना, बेचना या निवेश",
+          "label_kn": "ಆಸ್ತಿ ನಿರ್ಣಯ, ಖರೀದಿ, ಮಾರಾಟ ಅಥವಾ ಹೂಡಿಕೆ",
+          "prompt_addition": "WEALTH STATUS — Property Focus: Full real estate destiny reading. (a) 4H and Mars — the twin pillars of property decisions; (b) best year to buy: Jupiter transit over 4H + Mars dasha activation; (c) best year to sell: maximum value realization window; (d) should they buy in their city vs hometown vs another state?; (e) residential vs commercial vs land — which gives this chart the best return?; (f) any period when property decisions should be strictly avoided; (g) will they eventually own multiple properties or is this chart a single-home type?"
+        },
+        {
+          "id": "Q5E",
+          "label_en": "Investment, stocks, gold, mutual funds, crypto",
+          "label_hi": "निवेश, शेयर, सोना, म्यूचुअल फंड, क्रिप्टो",
+          "label_kn": "ಹೂಡಿಕೆ, ಷೇರು, ಚಿನ್ನ, ಮ್ಯೂಚುಯಲ್ ಫಂಡ್",
+          "prompt_addition": "WEALTH STATUS — Investment: (a) risk tolerance based on chart — Moon stability + 2H lord + Jupiter strength; (b) best asset class for this specific chart — detailed reasoning per asset type; (c) timing of investment cycles — when Jupiter and Venus are favorable vs when to stay in cash; (d) speculative tendency — Rahu in 5H creates risk-taking; how to channel it productively; (e) the years of maximum financial gain vs financial contraction in the next 10 years; (f) one investment mistake this chart repeatedly makes — identify and warn about it."
+        }
+      ]
+    },
+    {
+      "id": "Q6",
+      "theme": "Education & Exams",
+      "quote_en": "Saraswati does not bless those who study, she blesses those who study at the right time, in the right direction.",
+      "quote_hi": "सरस्वती उन्हें आशीर्वाद नहीं देती जो पढ़ते हैं, वह उन्हें आशीर्वाद देती हैं जो सही समय पर, सही दिशा में पढ़ते हैं।",
+      "quote_kn": "ಸರಸ್ವತಿ ಓದುವವರಿಗೆ ಆಶೀರ್ವಾದ ಮಾಡುವುದಿಲ್ಲ, ಸರಿಯಾದ ಸಮಯದಲ್ಲಿ, ಸರಿಯಾದ ದಿಕ್ಕಿನಲ್ಲಿ ಓದುವವರಿಗೆ ಆಶೀರ್ವಾದ ಮಾಡುತ್ತಾರೆ.",
+      "question_en": "What is your education or learning goal right now?",
+      "question_hi": "अभी आपका शिक्षा या अध्ययन लक्ष्य क्या है?",
+      "question_kn": "ಈಗ ನಿಮ್ಮ ಶಿಕ್ಷಣ ಅಥವಾ ಕಲಿಕೆಯ ಗುರಿ ಏನು?",
+      "type": "single_select",
+      "options": [
+        {
+          "id": "Q6A",
+          "label_en": "Competitive exams, UPSC, CAT, GATE, banking, NEET",
+          "label_hi": "प्रतियोगी परीक्षाएं, UPSC, CAT, GATE, बैंकिंग, NEET",
+          "label_kn": "ಸ್ಪರ್ಧಾತ್ಮಕ ಪರೀಕ್ಷೆಗಳು, UPSC, CAT, GATE, ಬ್ಯಾಂಕಿಂಗ್, NEET",
+          "prompt_addition": "EDUCATION — Competitive Exam: (a) Mercury-Jupiter strength for analytical success; (b) Saturn for discipline, endurance, long preparation cycles; (c) best exam attempt years — Mercury well-placed + favorable Jupiter transit; (d) which exam type this chart naturally succeeds in — engineering/management/civil services/medicine/law; (e) how many attempts before success — 6H strength (competitive persistence); (f) what time of day this person studies best (Moon's placement); (g) the specific gap or weakness in preparation that keeps appearing based on planetary indicators."
+        },
+        {
+          "id": "Q6B",
+          "label_en": "Higher education, Masters, PhD, professional course",
+          "label_hi": "उच्च शिक्षा, मास्टर्स, PhD, प्रोफेशनल कोर्स",
+          "label_kn": "ಉನ್ನತ ಶಿಕ್ಷಣ, ಮಾಸ್ಟರ್ಸ್, PhD, ವೃತ್ತಿಪರ ಕೋರ್ಸ್",
+          "prompt_addition": "EDUCATION — Higher Studies: (a) 9H — the house of higher education and teachers; (b) Jupiter — the guru of the chart, its strength determines depth of learning; (c) best years for starting a degree program; (d) field alignment — what specialization does this chart naturally support?; (e) teaching or research potential — 9H+5H+Jupiter combination; (f) whether the degree will directly translate to income or be a longer-term investment; (g) mentor or guide who will be instrumental — what type of person this will be."
+        },
+        {
+          "id": "Q6C",
+          "label_en": "Study abroad, which country and when?",
+          "label_hi": "विदेश में पढ़ाई, कौन सा देश और कब?",
+          "label_kn": "ವಿದೇಶದಲ್ಲಿ ಅಧ್ಯಯನ, ಯಾವ ದೇಶ ಮತ್ತು ಯಾವಾಗ?",
+          "prompt_addition": "EDUCATION — Study Abroad: (a) 9H+12H activation for foreign education; (b) Rahu — the planet of crossing oceans and entering foreign systems; (c) specific country type favored: US/UK/Canada (12H from Leo/Sun axis), Australia/NZ (Ketu+9H), Europe (Mercury+Venus abroad indicators), Gulf (Rahu+12H with Venus); (d) scholarship or loan — 6H vs 5H for funding mode; (e) whether the degree abroad will lead to staying there or returning; (f) the year when the foreign university acceptance is most likely; (g) visa and admission obstacles — if any, when they clear."
+        },
+        {
+          "id": "Q6D",
+          "label_en": "Change my field, I'm in the wrong subject or career stream",
+          "label_hi": "अपना क्षेत्र बदलना, मैं गलत विषय में हूं",
+          "label_kn": "ನನ್ನ ಕ್ಷೇತ್ರ ಬದಲಾಯಿಸಲು, ನಾನು ತಪ್ಪು ವಿಷಯದಲ್ಲಿದ್ದೇನೆ",
+          "prompt_addition": "EDUCATION — Field Change: (a) what field does the chart actually point toward vs current field; (b) is the dissatisfaction a Saturn-induced restlessness or a genuine mismatch?; (c) best time to make the transition; (d) what skills from the current field are transferable; (e) financial impact of the field change; (f) fastest reskilling path based on Mercury's strength and 4H (foundational learning) position."
+        },
+        {
+          "id": "Q6E",
+          "label_en": "Skill upgrade, professional certification or short course",
+          "label_hi": "कौशल उन्नयन, सर्टिफिकेशन या शॉर्ट कोर्स",
+          "label_kn": "ಕೌಶಲ ಅಪ್‌ಗ್ರೇಡ್, ಪ್ರಮಾಣಪತ್ರ ಅಥವಾ ಅಲ್ಪಾವಧಿ ಕೋರ್ಸ್",
+          "prompt_addition": "EDUCATION — Skill Upgrade: (a) Mercury in 3H or well-placed — fast learner, certification-friendly; (b) best fields to certify in based on chart (data/tech/finance/management/health/creative); (c) the skill that will give the fastest career or income return; (d) when to invest in learning vs when to execute with current skills; (e) online vs in-person learning — which this chart benefits from more."
+        },
+        {
+          "id": "Q6F",
+          "label_en": "Not actively studying, education is not my current focus",
+          "label_hi": "अभी पढ़ाई नहीं, शिक्षा फिलहाल प्राथमिकता नहीं",
+          "label_kn": "ಈಗ ಸಕ್ರಿಯವಾಗಿ ಓದುತ್ತಿಲ್ಲ, ಶಿಕ್ಷಣ ಈಗ ಆದ್ಯತೆ ಅಲ್ಲ",
+          "prompt_addition": "EDUCATION — Not Focus: Keep education section to one paragraph. Note any upcoming natural learning window they may want to be aware of, but do not expand analysis."
+        }
+      ]
+    },
+    {
+      "id": "Q7",
+      "theme": "Health & Wellbeing",
+      "quote_en": "The body is the vehicle of the soul's journey. The stars do not decide your illness, but they show when the vehicle needs attention.",
+      "quote_hi": "शरीर आत्मा की यात्रा का वाहन है। सितारे आपकी बीमारी तय नहीं करते, लेकिन वे दिखाते हैं कि वाहन को कब ध्यान की जरूरत है।",
+      "quote_kn": "ದೇಹ ಆತ್ಮದ ಯಾತ್ರೆಯ ವಾಹನ. ನಕ್ಷತ್ರಗಳು ನಿಮ್ಮ ಕಾಯಿಲೆ ನಿರ್ಧರಿಸುವುದಿಲ್ಲ, ಆದರೆ ವಾಹನಕ್ಕೆ ಯಾವಾಗ ಗಮನ ಬೇಕೆಂದು ತೋರಿಸುತ್ತವೆ.",
+      "question_en": "How are you and your body doing right now?",
+      "question_hi": "आप और आपका शरीर अभी कैसे हैं?",
+      "question_kn": "ನೀವು ಮತ್ತು ನಿಮ್ಮ ದೇಹ ಈಗ ಹೇಗಿದ್ದೀರಿ?",
+      "type": "single_select",
+      "options": [
+        {
+          "id": "Q7A",
+          "label_en": "Dealing with a recurring health issue",
+          "label_hi": "बार-बार होने वाली स्वास्थ्य समस्या से जूझ रहा/रही हूं",
+          "label_kn": "ಪುನರಾವರ್ತಿತ ಆರೋಗ್ಯ ಸಮಸ್ಯೆಯನ್ನು ಎದುರಿಸುತ್ತಿದ್ದೇನೆ",
+          "prompt_addition": "HEALTH — Recurring Issue: (a) 6H — the house of disease and its chronic nature; (b) 8H — sudden health events and surgeries; (c) Lagna lord's strength — overall vitality and recovery power; (d) which body area is most vulnerable based on lagna sign (Aries=head, Taurus=throat, Gemini=lungs, Cancer=chest, Leo=heart, Virgo=digestive, Libra=kidneys, Scorpio=reproductive, Sagittarius=hips/liver, Capricorn=joints, Aquarius=nervous system, Pisces=feet/immunity); (e) when does the health pressure ease — dasha shift or Saturn transit moving away; (f) what natural practice (ayurveda, yoga, planetary remedy) would benefit this specific chart type. NEVER diagnose. ALWAYS recommend consulting a qualified doctor."
+        },
+        {
+          "id": "Q7B",
+          "label_en": "Mental health, anxiety, stress, or emotional weight",
+          "label_hi": "मानसिक स्वास्थ्य, चिंता, तनाव या भावनात्मक बोझ",
+          "label_kn": "ಮಾನಸಿಕ ಆರೋಗ್ಯ, ಆತಂಕ, ಒತ್ತಡ ಅಥವಾ ಭಾವನಾತ್ಮಕ ಭಾರ",
+          "prompt_addition": "HEALTH — Mental Wellbeing: Most sensitive section — write with absolute care and warmth. (a) Moon is the mind — its strength, nakshatra, and afflictions determine mental weather patterns; (b) Saturn-Moon combination: the inner heaviness that feels like a weight the person carries alone — acknowledge it, name it as planetary, give it an end date; (c) Rahu in 4H or 12H: the restless, unsettled mental energy; (d) when does the current mental pressure lift — exact dasha transition or transit event; (e) what daily planetary remedy would most directly calm this Moon type; (f) what strength does this mental pattern give — the same sensitivity that creates anxiety often creates deep empathy, creativity, and perception. Name that gift. Frame as planetary weather, never clinical. ALWAYS encourage professional support if they are struggling."
+        },
+        {
+          "id": "Q7C",
+          "label_en": "Family member's health is a concern",
+          "label_hi": "परिवार के किसी सदस्य का स्वास्थ्य चिंताजनक है",
+          "label_kn": "ಕುಟುಂಬದ ಸದಸ್ಯರ ಆರೋಗ್ಯ ಕಾಳಜಿಯಿದೆ",
+          "prompt_addition": "HEALTH — Family Member: (a) 4H for mother's health; 9H for father's health; 3H for siblings; 5H for children; (b) current dasha lords aspecting these houses; (c) when is the period of concern most acute; (d) when does stability return in the family health context; (e) what can this person do astrologically and practically to support their family member during this period. Frame with care — this person is carrying the weight of someone they love."
+        },
+        {
+          "id": "Q7D",
+          "label_en": "Physically well but feeling drained or low energy",
+          "label_hi": "शारीरिक रूप से ठीक पर थका हुआ/थकी हुई महसूस कर रहा/रही हूं",
+          "label_kn": "ದೈಹಿಕವಾಗಿ ಚೆನ್ನಾಗಿದ್ದೇನೆ ಆದರೆ ಶಕ್ತಿ ಕಡಿಮೆ ಅನಿಸುತ್ತದೆ",
+          "prompt_addition": "HEALTH — Energy Drain: (a) 12H and Sun — loss of vitality when Sun is under pressure; (b) Saturn transit on Lagna or Moon — the weight without cause; (c) what this chart needs most for energy restoration (specific planet remedy); (d) when does natural vitality return — seasonal or dasha-based; (e) what this person might be giving away energetically that is depleting them (over-responsibility: Saturn in 1H; over-sensitivity: Moon in 12H)."
+        },
+        {
+          "id": "Q7E",
+          "label_en": "Health is fine, just want to know what to watch for",
+          "label_hi": "स्वास्थ्य ठीक है, बस जानना चाहता/चाहती हूं क्या देखना है",
+          "label_kn": "ಆರೋಗ್ಯ ಚೆನ್ನಾಗಿದೆ, ಏನು ಗಮನಿಸಬೇಕೆಂದು ತಿಳಿಯಲು ಬಯಸುತ್ತೇನೆ",
+          "prompt_addition": "HEALTH — Preventive: (a) the one health area this chart shows requires the most preventive attention; (b) the period in the next 5 years when health vigilance is highest; (c) what the Ayurvedic constitution of this chart suggests about diet, sleep, and lifestyle; (d) one simple planetary remedy to maintain good health for this lagna type."
+        }
+      ]
+    },
+    {
+      "id": "Q8",
+      "theme": "Family & Roots",
+      "quote_en": "The tree with the deepest roots stands tallest. Your family karma is not a burden, it is the ground you grow from.",
+      "quote_hi": "सबसे गहरी जड़ों वाला पेड़ सबसे ऊंचा खड़ा होता है। आपका पारिवारिक कर्म बोझ नहीं है, यह वह ज़मीन है जिससे आप बढ़ते हैं।",
+      "quote_kn": "ಆಳವಾದ ಬೇರುಗಳಿರುವ ಮರ ಅತ್ಯಂತ ಎತ್ತರವಾಗಿ ನಿಲ್ಲುತ್ತದೆ. ನಿಮ್ಮ ಕುಟುಂಬ ಕರ್ಮ ಹೊರೆಯಲ್ಲ, ಇದು ನೀವು ಬೆಳೆಯುವ ನೆಲ.",
+      "question_en": "What is happening in your family life that you carry with you?",
+      "question_hi": "आपके पारिवारिक जीवन में क्या हो रहा है जो आप अपने साथ लेकर चलते हैं?",
+      "question_kn": "ನಿಮ್ಮ ಕುಟುಂಬ ಜೀವನದಲ್ಲಿ ಏನಾಗುತ್ತಿದೆ ಎಂಬುದನ್ನು ನೀವು ಜೊತೆಯಲ್ಲಿ ಒಯ್ಯುತ್ತೀರಿ?",
+      "type": "single_select",
+      "options": [
+        {
+          "id": "Q8A",
+          "label_en": "Family tension, parents, in-laws, or siblings",
+          "label_hi": "पारिवारिक तनाव, माता-पिता, ससुराल या भाई-बहन",
+          "label_kn": "ಕುಟುಂಬ ತಣ್ಣನೆ, ಪೋಷಕರು, ಮಾವ-ಅತ್ತೆ ಅಥವಾ ಒಡಹುಟ್ಟಿದವರು",
+          "prompt_addition": "FAMILY — Tension: (a) 4H (home/mother), 9H (father/elder), 3H (siblings), 8H (in-laws) — which is under planetary pressure currently; (b) root cause of tension from a karmic standpoint; (c) when does the tension ease — specific dasha or transit; (d) is this person meant to lead the family or needs to step back; (e) Pitra Dosha connection if present — is ancestral pattern contributing to current family friction?; (f) what this person can do to create peace without losing themselves."
+        },
+        {
+          "id": "Q8B",
+          "label_en": "I want children, when and how many?",
+          "label_hi": "बच्चे चाहिए, कब और कितने?",
+          "label_kn": "ಮಕ್ಕಳು ಬೇಕು, ಯಾವಾಗ ಮತ್ತು ಎಷ್ಟು?",
+          "prompt_addition": "FAMILY — Children: (a) 5H is the house of children — its lord, strength, and Jupiter's role; (b) specific window for first child: Jupiter transit over 5H + 5H lord dasha; (c) number of children indicator from 5H and Jupiter; (d) any delay indicators — Saturn aspect on 5H, debilitated 5H lord; (e) if delays are indicated — when do they resolve and what helps; (f) gender of first child based on traditional indicators (always present as possible indicator, not certainty). Handle with sensitivity — this is often a deeply emotional topic."
+        },
+        {
+          "id": "Q8C",
+          "label_en": "Joint family vs living separately, what fits my chart?",
+          "label_hi": "संयुक्त परिवार बनाम अलग रहना, क्या मेरी कुंडली के लिए उचित है?",
+          "label_kn": "ಜಂಟಿ ಕುಟುಂಬ vs ಪ್ರತ್ಯೇಕ ಜೀವಿಸುವುದು, ನನ್ನ ಕುಂಡಲಿಗೆ ಯಾವುದು ಸರಿ?",
+          "prompt_addition": "FAMILY — Living Arrangement: (a) 4H for attachment to home and tradition vs 12H for detachment and independence; (b) Moon's placement — sensitive Moons need peace over proximity; (c) whether the chart supports joint family prosperity or thrives in independence; (d) if living separately — how to maintain family bonds without losing individual peace; (e) the best geographical distance for this person's happiness (same city, different city, different country)."
+        },
+        {
+          "id": "Q8D",
+          "label_en": "Parents' health or longevity concerns me",
+          "label_hi": "माता-पिता का स्वास्थ्य या दीर्घायु मुझे चिंतित करती है",
+          "label_kn": "ಪೋಷಕರ ಆರೋಗ್ಯ ಅಥವಾ ದೀರ್ಘಾಯುಷ್ಯ ನನ್ನನ್ನು ಚಿಂತೆಗೀಡು ಮಾಡುತ್ತದೆ",
+          "prompt_addition": "FAMILY — Parental Health: Handle with extraordinary care. (a) 4H (mother) and 9H (father) — strength and current planetary pressure; (b) which parent's chart needs more attention currently based on dasha; (c) when the period of concern is most acute vs when stability returns; (d) what role this person plays in caring for aging parents — and is this chart built for that role or will it be a sacrifice requiring support; (e) what can this person do practically and spiritually to support their parents during this period. Compassionate tone — this is someone who loves their parents deeply."
+        },
+        {
+          "id": "Q8E",
+          "label_en": "Family life is smooth, no major concerns",
+          "label_hi": "पारिवारिक जीवन सुचारू है, कोई बड़ी चिंता नहीं",
+          "label_kn": "ಕುಟುಂಬ ಜೀವನ ಸುಗಮ, ಯಾವುದೇ ಪ್ರಮುಖ ಕಾಳಜಿ ಇಲ್ಲ",
+          "prompt_addition": "FAMILY — Smooth: Keep family section to one positive paragraph noting the chart's support for family harmony. Note the upcoming family joy window (child, celebration, or reunion) if visible in dasha."
+        }
+      ]
+    },
+    {
+      "id": "Q9",
+      "theme": "Foreign Lands & Migration",
+      "quote_en": "Not every soul is meant to stay where it was born. Some are planted in one soil and bloom in another.",
+      "quote_hi": "हर आत्मा का जन्म उसी जगह रहने के लिए नहीं हुआ। कुछ एक मिट्टी में लगाई जाती हैं और दूसरी मिट्टी में खिलती हैं।",
+      "quote_kn": "ಪ್ರತಿ ಆತ್ಮವೂ ಹುಟ್ಟಿದ ಸ್ಥಳದಲ್ಲೇ ಉಳಿಯಲು ಉದ್ದೇಶಿಸಿಲ್ಲ. ಕೆಲವರು ಒಂದು ಮಣ್ಣಿನಲ್ಲಿ ನೆಡಲ್ಪಡುತ್ತಾರೆ ಮತ್ತು ಇನ್ನೊಂದರಲ್ಲಿ ಅರಳುತ್ತಾರೆ.",
+      "question_en": "What is your relationship with the idea of living or working abroad?",
+      "question_hi": "विदेश में रहने या काम करने के विचार से आपका क्या रिश्ता है?",
+      "question_kn": "ವಿದೇಶದಲ್ಲಿ ವಾಸಿಸುವ ಅಥವಾ ಕೆಲಸ ಮಾಡುವ ಕಲ್ಪನೆಯೊಂದಿಗೆ ನಿಮ್ಮ ಸಂಬಂಧ ಏನು?",
+      "type": "single_select",
+      "options": [
+        {
+          "id": "Q9A",
+          "label_en": "I strongly want to go abroad, what's stopping me?",
+          "label_hi": "मैं विदेश जाना चाहता/चाहती हूं, क्या रोक रहा है?",
+          "label_kn": "ನಾನು ವಿದೇಶಕ್ಕೆ ಹೋಗಲು ತೀವ್ರ ಬಯಸುತ್ತೇನೆ, ಏನು ತಡೆಯುತ್ತಿದೆ?",
+          "prompt_addition": "FOREIGN — Blocked Desire: (a) identify the planetary obstacle — Saturn on 12H/9H (delay not denial), Rahu not activated yet, or 12H lord in difficult dasha; (b) is foreign settlement written in this chart — yes/no with planetary reasoning; (c) the specific window when the foreign opportunity opens; (d) what documentation, skill, or preparation can be done NOW in anticipation; (e) which country this chart most favors; (f) what happens if they go vs wait one more year — specific comparison."
+        },
+        {
+          "id": "Q9B",
+          "label_en": "I have a specific opportunity, should I take it?",
+          "label_hi": "एक खास मौका है, क्या मुझे लेना चाहिए?",
+          "label_kn": "ನಿರ್ದಿಷ್ಟ ಅವಕಾಶ ಇದೆ, ತೆಗೆದುಕೊಳ್ಳಬೇಕೇ?",
+          "prompt_addition": "FOREIGN — Specific Opportunity: (a) Is the current dasha favorable for foreign moves? — 12H lord, 9H lord, Rahu dasha states; (b) Jupiter and Saturn's current transit positions relative to 12H and 9H; (c) is this the RIGHT opportunity or will a better one come in 12-18 months?; (d) what the country/direction of this opportunity says about its longevity; (e) verdict: take it, wait, or take it with specific conditions."
+        },
+        {
+          "id": "Q9C",
+          "label_en": "Already abroad, will I settle permanently or return?",
+          "label_hi": "पहले से विदेश में हूं, क्या स्थायी रूप से रहूंगा/रहूंगी या लौटूंगा/लौटूंगी?",
+          "label_kn": "ಈಗಾಗಲೇ ವಿದೇಶದಲ್ಲಿದ್ದೇನೆ, ಶಾಶ್ವತವಾಗಿ ಉಳಿಯುತ್ತೇನೆಯೇ ಅಥವಾ ಹಿಂದಿರುಗುತ್ತೇನೆಯೇ?",
+          "prompt_addition": "FOREIGN — Already There: (a) is permanent foreign settlement supported — 12H strength; (b) will there be a pull back to India — Moon's emotional attachment to homeland, 4H lord's placement; (c) career ceiling abroad vs in India for this chart; (d) marriage — will the partner be from the current country or India?; (e) children born abroad vs in India — which does the chart support; (f) when to buy property — abroad or India first?"
+        },
+        {
+          "id": "Q9D",
+          "label_en": "India is my home, I have no desire to go abroad",
+          "label_hi": "भारत मेरा घर है, विदेश जाने की इच्छा नहीं",
+          "label_kn": "ಭಾರತ ನನ್ನ ಮನೆ, ವಿದೇಶಕ್ಕೆ ಹೋಗುವ ಬಯಕೆ ಇಲ್ಲ",
+          "prompt_addition": "FOREIGN — India-Rooted: Keep foreign section to one line. Redirect full analysis to India-based career, wealth, and property building. Identify the best city in India for this person's career and life based on planetary directions (East/North/West/South from birthplace)."
+        }
+      ]
+    },
+    {
+      "id": "Q10",
+      "theme": "Spiritual Path & Life Purpose",
+      "quote_en": "The last question is always the first one: What am I here for? The Kundli does not answer this for you, it helps you remember what you already know.",
+      "quote_hi": "अंतिम प्रश्न हमेशा पहला होता है: मैं यहाँ किसलिए हूं? कुंडली इसका जवाब आपके लिए नहीं देती, यह आपको वह याद दिलाती है जो आप पहले से जानते हैं।",
+      "quote_kn": "ಕೊನೆಯ ಪ್ರಶ್ನೆ ಯಾವಾಗಲೂ ಮೊದಲನೆಯದು: ನಾನು ಇಲ್ಲಿ ಯಾಕೆ ಇದ್ದೇನೆ? ಕುಂಡಲಿ ನಿಮಗೆ ಈ ಉತ್ತರ ಕೊಡುವುದಿಲ್ಲ, ಈಗಾಗಲೇ ನಿಮಗೆ ಗೊತ್ತಿರುವುದನ್ನು ನೆನಪಿಸಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ.",
+      "question_en": "What is the one thing your soul is truly searching for right now?",
+      "question_hi": "अभी आपकी आत्मा सच में क्या खोज रही है?",
+      "question_kn": "ಈಗ ನಿಮ್ಮ ಆತ್ಮ ನಿಜವಾಗಿಯೂ ಏನನ್ನು ಹುಡುಕುತ್ತಿದೆ?",
+      "type": "single_select",
+      "options": [
+        {
+          "id": "Q10A",
+          "label_en": "Purpose, I want to understand why I am here",
+          "label_hi": "उद्देश्य, मैं समझना चाहता/चाहती हूं मैं यहाँ क्यों हूं",
+          "label_kn": "ಉದ್ದೇಶ, ನಾನು ಇಲ್ಲಿ ಯಾಕೆ ಇದ್ದೇನೆ ಎಂದು ಅರ್ಥಮಾಡಿಕೊಳ್ಳಲು ಬಯಸುತ್ತೇನೆ",
+          "prompt_addition": "SPIRITUAL — Life Purpose: Add 'Dharma & Soul Direction' section: (a) Atmakaraka — the planet with the highest degree, the soul's primary lesson in this lifetime; (b) 1H+5H+9H — the dharma triangle; what it reveals about this person's deepest calling; (c) 12H — spiritual liberation indicators; is this a materially-oriented chart or one moving toward transcendence?; (d) Rahu's sign and house — the direction the soul is expanding toward in this lifetime; (e) Ketu's placement — what must be released to move forward; (f) the one quality this person is here to develop and the one quality they came in with already perfected; (g) how does their practical life path connect to their spiritual purpose — give a synthesis paragraph that ties the whole chart together."
+        },
+        {
+          "id": "Q10B",
+          "label_en": "Fortune, when will my luck finally turn?",
+          "label_hi": "भाग्य, मेरा भाग्य कब बदलेगा?",
+          "label_kn": "ಭಾಗ್ಯ, ನನ್ನ ಅದೃಷ್ಟ ಯಾವಾಗ ತಿರುಗುತ್ತದೆ?",
+          "prompt_addition": "SPIRITUAL — Fortune & Luck: (a) 9H and its lord — the house of fortune, grace, and blessings; (b) Jupiter's current and upcoming transit — Jupiter over 9H or Lagna is a known prosperity trigger; (c) when does the 'luck threshold' activate — specific dasha transition that shifts the overall life energy; (d) what has been suppressing luck until now (Saturn's restriction, or Rahu misdirecting effort); (e) one practical and one spiritual action that aligns this person with their natural fortune; (f) the year when multiple areas of life simultaneously improve — give a specific window."
+        },
+        {
+          "id": "Q10C",
+          "label_en": "Karma, I want to understand the patterns in my life",
+          "label_hi": "कर्म, मैं अपने जीवन के पैटर्न समझना चाहता/चाहती हूं",
+          "label_kn": "ಕರ್ಮ, ನನ್ನ ಜೀವನದ ಮಾದರಿಗಳನ್ನು ಅರ್ಥಮಾಡಿಕೊಳ್ಳಲು ಬಯಸುತ್ತೇನೆ",
+          "prompt_addition": "SPIRITUAL — Karmic Patterns: (a) Rahu-Ketu axis — the karmic highway of this lifetime; what direction the soul is traveling; (b) Saturn's placement — the lessons this person keeps encountering until they integrate them; (c) any repeating life themes identified from 8H and 12H (loss-and-recovery, sudden change, isolation-and-emergence); (d) Pitra Dosha if present — which ancestral pattern is playing through this person's life; (e) the 'karmic contract' of this lifetime — what they came here to learn, offer, and release; (f) when the primary karmic burden lightens — dasha transition that signals a release."
+        },
+        {
+          "id": "Q10D",
+          "label_en": "Protection, I want to protect what I have built",
+          "label_hi": "सुरक्षा, जो बनाया है उसे बचाना चाहता/चाहती हूं",
+          "label_kn": "ರಕ್ಷಣೆ, ನಾನು ಕಟ್ಟಿದ್ದನ್ನು ರಕ್ಷಿಸಲು ಬಯಸುತ್ತೇನೆ",
+          "prompt_addition": "SPIRITUAL — Protection: (a) which areas of life are most vulnerable to sudden loss or disruption — 8H and 12H activations; (b) Saturn transit on built assets — when protection is most needed; (c) specific periods requiring extra financial and relationship caution; (d) which remedy gives the strongest protective shield for this lagna type; (e) the enemy or competitor indicator — 6H lord's current dasha and how to navigate it; (f) what has already been built that is truly permanent and beyond risk."
+        },
+        {
+          "id": "Q10E",
+          "label_en": "Peace, I am doing okay and just want inner stability",
+          "label_hi": "शांति, मैं ठीक हूं, बस आंतरिक स्थिरता चाहता/चाहती हूं",
+          "label_kn": "ಶಾಂತಿ, ನಾನು ಚೆನ್ನಾಗಿದ್ದೇನೆ, ಕೇವಲ ಆಂತರಿಕ ಸ್ಥಿರತೆ ಬಯಸುತ್ತೇನೆ",
+          "prompt_addition": "SPIRITUAL — Peace & Stability: (a) Moon's placement and its current dasha relationship — the barometer of inner stability; (b) what disrupts this person's peace most often and why (planetary pattern); (c) what this chart is naturally designed to enjoy — what brings genuine joy for this lagna type; (d) the next 3 years in plain terms — is this a period of consolidation and peace or will change come?; (e) one practice that would make this person's daily life feel most aligned with their chart. Write as a letter — warm, personal, grounded."
+        }
+      ]
+    }
+  ],
+  "prompt_assembly_logic": {
+    "description": "After all 10 questions are answered, the selected option prompt_additions are concatenated and appended to AGENT_4_BASE_SYSTEM under the heading PATH_ANALYSIS_BLOCK",
+    "format": "\n\n═══════════════════════════════════════\nPATH ANALYSIS BLOCK — PERSONALIZED FOCUS\n═══════════════════════════════════════\nThe following are the specific life paths this person has indicated they are navigating. For each block below, go DEEPER than the standard section. These areas must receive expanded, specific, personal analysis. Do not just address them in passing — give each block at least a full subsection.\n\n{concatenated_prompt_additions}",
+    "closing_instruction": "After addressing all PATH ANALYSIS blocks, add a closing subsection titled 'Your Path Forward — Putting It All Together' that synthesizes ALL selected paths into one coherent narrative. Show how career, relationship, wealth, and spiritual paths interact and reinforce each other in this specific chart. Give the single most important thing this person should do in the next 6 months."
+  }
+}
