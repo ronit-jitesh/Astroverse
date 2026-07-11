@@ -1,36 +1,37 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Astroverse
 
-## Getting Started
+Live, revenue-generating product: a customer pays, and gets a finished,
+professionally typeset PDF report back automatically, in English or Hindi,
+usually within minutes, with zero manual intervention.
 
-First, run the development server:
+**Live:** [theastroverse.in](https://theastroverse.in)
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## What I own
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+The layer between the product and the customer: the post-purchase
+pipeline, production infrastructure, deployment process, and technical SEO.
+Built and shipped alongside a co-founder.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## How it works
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+1. A customer pays through a payment-gated surface (Razorpay, server-verified).
+2. A Python worker polls Supabase for new submissions.
+3. LLM-assisted analysis runs, a notebook executes, and the result is
+   rendered from LaTeX to a typeset PDF.
+4. The PDF uploads to storage and the customer is notified by transactional
+   email, in the same language as their report, over verified DNS
+   (SPF/DKIM/DMARC).
+5. Every step in the chain is designed to never throw silently — a
+   transient failure can't roll back a paid, already-generated report.
 
-## Learn More
+## Stack
 
-To learn more about Next.js, take a look at the following resources:
+Python (worker pipeline), Next.js 16, Supabase, Razorpay, Resend, Vercel.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Notes
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- Three payment-gated product surfaces, ₹399–999 pricing.
+- Technical SEO built from zero: dynamic sitemap and robots.txt, Open
+  Graph and JSON-LD structured data, indexed via Google Search Console.
+- Two developers shipping in parallel against production, merge-master-first
+  workflow, zero post-merge conflicts.
